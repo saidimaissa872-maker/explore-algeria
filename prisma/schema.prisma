@@ -1,0 +1,104 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Region {
+  id           String        @id
+  nameFr       String
+  nameEn       String
+  descriptionFr String
+  descriptionEn String
+  destinations Destination[]
+  createdAt    DateTime      @default(now())
+}
+
+model Destination {
+  id             String           @id
+  slug           String           @unique
+  nameFr         String
+  nameEn         String
+  regionId       String
+  region         Region           @relation(fields: [regionId], references: [id])
+  shortFr        String
+  shortEn        String
+  descriptionFr  String
+  descriptionEn  String
+  locationFr     String
+  locationEn     String
+  categories     CategoryOnDestination[]
+  attractions    Attraction[]
+  activities     Activity[]
+  tips           Tip[]
+  usefulInfo     UsefulInfo[]
+  sources        Source[]
+  isDemo         Boolean          @default(true)
+  featured       Boolean          @default(false)
+  popular        Boolean          @default(false)
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+}
+
+model Category {
+  id           String                  @id
+  nameFr       String
+  nameEn       String
+  destinations CategoryOnDestination[]
+}
+
+model CategoryOnDestination {
+  destinationId String
+  categoryId    String
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+  category      Category    @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([destinationId, categoryId])
+}
+
+model Attraction {
+  id            String      @id @default(cuid())
+  destinationId String
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+  nameFr        String
+  nameEn        String
+}
+
+model Activity {
+  id            String      @id @default(cuid())
+  destinationId String
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+  labelFr       String
+  labelEn       String
+}
+
+model Tip {
+  id            String      @id @default(cuid())
+  destinationId String
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+  textFr        String
+  textEn        String
+}
+
+model UsefulInfo {
+  id            String      @id @default(cuid())
+  destinationId String
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+  labelFr       String
+  labelEn       String
+  valueFr       String
+  valueEn       String
+}
+
+model Source {
+  id            String      @id @default(cuid())
+  destinationId String
+  destination   Destination @relation(fields: [destinationId], references: [id], onDelete: Cascade)
+  label         String
+  url           String
+  verifiedAt    DateTime?
+  isOfficial    Boolean     @default(false)
+}

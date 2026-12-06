@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Découvrez cette destination d'Algérie : guide, points forts, meilleure période et conseils pratiques." />
+  <title>Destination — Explore Algeria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Explore Algeria — accueil">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1 5.1-2.1z" fill="currentColor" stroke="none" /></svg></span>
+        <span class="brand-text"><b>EXPLORE</b><span>Algeria</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="destinations.html" class="nav-link active">Destinations</a>
+        <a href="gallery.html" class="nav-link">Galerie</a>
+        <a href="about.html" class="nav-link">À propos</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="destinations.html?fav=1" class="icon-btn" aria-label="Mes favoris" title="Mes favoris">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20.5S4.5 16 2.2 11.5C.6 8.2 2.1 4.8 5.4 4.8c1.8 0 3.2 1 4.4 2.6C11 5.8 12.4 4.8 14.2 4.8c3.3 0 4.8 3.4 3.2 6.7C19.5 16 12 20.5 12 20.5z" /></svg>
+          <span class="count" data-fav-count style="display:none">0</span>
+        </a>
+        <button class="icon-btn" id="themeToggle" aria-label="Changer de thème"></button>
+        <a href="contact.html" class="btn btn-primary btn-sm">Préparer mon voyage</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="destMain">
+    <section class="dest-hero">
+      <div class="hero-media" id="destHeroMedia" aria-hidden="true"></div>
+      <div class="dest-hero-overlay"></div>
+      <div class="container dest-hero-inner" id="destHeroInner">
+        <div class="breadcrumb"><a href="index.html">Accueil</a><span class="sep">/</span><a href="destinations.html">Destinations</a><span class="sep">/</span><span>Chargement…</span></div>
+        <h1>Chargement…</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container dest-layout">
+        <div class="dest-content" id="destContent"></div>
+        <aside id="destSide"></aside>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="relatedSection" style="display:none">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <span class="eyebrow">Continuez l'exploration</span>
+            <h2 class="section-title">Destinations similaires</h2>
+          </div>
+          <a href="destinations.html" class="btn btn-ghost">Tout voir <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="grid-dest" id="relatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand footer-brand">
+            <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1 5.1-2.1z" fill="currentColor" stroke="none"/></svg></span>
+            <span class="brand-text"><b>EXPLORE</b><span>Algeria</span></span>
+          </a>
+          <p>Votre guide pour découvrir les merveilles de l'Algérie : culture, histoire, désert et littoral.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explorer</h4>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="gallery.html">Galerie</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Catégories</h4>
+          <ul>
+            <li><a href="destinations.html?cat=desert">Désert & Sahara</a></li>
+            <li><a href="destinations.html?cat=patrimoine">Patrimoine</a></li>
+            <li><a href="destinations.html?cat=mer">Mer & littoral</a></li>
+            <li><a href="destinations.html?cat=oasis">Oasis</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Restons en contact</h4>
+          <ul>
+            <li><a href="mailto:contact@explore-algeria.dz">contact@explore-algeria.dz</a></li>
+            <li><a href="tel:+213000000000">+213 (0) 00 00 00 00</a></li>
+            <li><a href="contact.html">Alger, Algérie</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Explore Algeria — Tous droits réservés.</p>
+        <p>Fait avec passion pour l'Algérie 🇩🇿</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Retour en haut">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/destination.js"></script>
+</body>
+</html>

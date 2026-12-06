@@ -1,0 +1,86 @@
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3000
+   - Network:      http://10.62.193.42:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 3.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 6.7s (665 modules)
+ GET / 200 in 7283ms
+ GET / 200 in 124ms
+ GET / 200 in 405ms
+ ○ Compiling /destinations ...
+ ✓ Compiled /destinations in 785ms (676 modules)
+ GET /destinations 200 in 1254ms
+ ✓ Compiled in 480ms (264 modules)
+ GET /destinations 200 in 191ms
+ GET /destinations 200 in 70ms
+ GET /destinations 200 in 35ms
+ ○ Compiling /regions ...
+ ✓ Compiled /regions in 667ms (685 modules)
+ GET /regions 200 in 747ms
+ GET /regions 200 in 43ms
+ ✓ Compiled in 334ms (266 modules)
+ GET /regions 200 in 50ms
+ ✓ Compiled in 726ms (685 modules)
+ GET /regions 200 in 122ms
+ ✓ Compiled in 501ms (689 modules)
+ GET /regions 200 in 76ms
+ ✓ Compiled in 930ms (689 modules)
+ GET /regions 200 in 101ms
+ ✓ Compiled in 449ms (689 modules)
+ ✓ Compiled in 530ms (689 modules)
+ ✓ Compiled in 600ms (689 modules)
+ ✓ Compiled in 465ms (689 modules)
+ ✓ Compiled in 451ms (689 modules)
+ ✓ Compiled in 385ms (689 modules)
+ ✓ Compiled in 437ms (689 modules)
+ ✓ Compiled in 819ms (689 modules)
+ ✓ Compiled in 302ms (689 modules)
+ ✓ Compiled in 141ms (268 modules)
+ ✓ Compiled in 182ms (268 modules)
+ ✓ Compiled in 200ms (268 modules)
+ ✓ Compiled in 157ms (268 modules)
+ ✓ Compiled in 144ms (268 modules)
+ ✓ Compiled in 174ms (268 modules)
+ ✓ Compiled in 196ms (268 modules)
+ ✓ Compiled in 248ms (268 modules)
+ ✓ Compiled in 230ms (268 modules)
+ ✓ Compiled in 233ms (268 modules)
+ ✓ Compiled in 185ms (268 modules)
+ ✓ Compiled in 237ms (675 modules)
+ ✓ Compiled in 270ms (675 modules)
+ ✓ Compiled in 239ms (268 modules)
+ ✓ Compiled in 184ms (268 modules)
+ ✓ Compiled in 288ms (268 modules)
+ ✓ Compiled in 185ms (268 modules)
+ ✓ Compiled in 157ms (268 modules)
+ ✓ Compiled in 179ms (268 modules)
+ ✓ Compiled in 417ms (689 modules)
+ ✓ Compiled in 228ms (675 modules)
+ GET / 200 in 465ms
+ GET / 200 in 77ms
+ GET /destinations 200 in 113ms
+ ○ Compiling /favorites ...
+ ✓ Compiled /favorites in 3.2s (708 modules)
+ GET /experiences 200 in 3604ms
+ GET /about 200 in 3605ms
+ GET /culture 200 in 3607ms
+ GET /favorites 200 in 3384ms
+ ○ Compiling /contact ...
+ ✓ Compiled /contact in 4s (1081 modules)
+ GET /planner 200 in 3975ms
+ GET /contact 200 in 3976ms
+ GET /regions 500 in 7841ms
+ ○ Compiling /destinations/[slug] ...
+ ✓ Compiled /destinations/[slug] in 747ms (1100 modules)
+ GET /destinations/tipaza 200 in 1794ms
+ GET /destinations/alger 200 in 1798ms
+ GET /destinations/djanet 200 in 1795ms
+ GET /destinations/ghardaia 200 in 1797ms
+ GET /destinations/annaba 200 in 112ms
+ GET /planner 200 in 64ms
+ GET /culture 200 in 65ms
+ GET / 500 in 457ms
+[?25h
